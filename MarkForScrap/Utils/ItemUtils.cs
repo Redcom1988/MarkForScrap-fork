@@ -7,11 +7,14 @@ namespace MarkForScrap.Utils
         public static bool IsScrappable(ItemIndex idx)
         {
             ItemDef def = ItemCatalog.GetItemDef(idx);
+            if (!def)
+                return false;
+
             ItemTierDef tierDef = ItemTierCatalog.GetItemTierDef(def.tier);
 
             if (
                 !def.canRemove
-                || !tierDef.canScrap
+                || (tierDef && !tierDef.canScrap)
                 || def.ContainsTag(ItemTag.Scrap)
                 || def.ContainsTag(ItemTag.ObjectiveRelated)
             )

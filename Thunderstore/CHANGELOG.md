@@ -1,5 +1,13 @@
 # Change Log
 
+## 1.1.4
+
+* Fork maintenance release by Redcom1988.
+* Fixed items with the `Technology` tag (such as Personal Shield Generator, Repulsion Armor Plate, Bandolier, Stun Chance on Hit, and others) being incorrectly treated as `ObjectiveRelated` and blocked from marking.
+* Updated `RiskOfRain2.GameLibs` to 1.5.0-r.1 and `MMHOOK.RoR2` to 2026.10.8 for the current Risk of Rain 2 version.
+* Added null checks for item and item tier lookups.
+* Temporary and rental items remain unmarkable.
+
 ## 1.1.3
 
 * Add HookGenPatcher and Risk_Of_Options as dependencies

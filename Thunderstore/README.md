@@ -1,4 +1,6 @@
-# MarkForScrap
+# MarkForScrap (fork)
+
+This is a fork of [MarkForScrap](https://github.com/eviegc/MarkForScrap) by **eviegc**. The original mod, code, and design belong to eviegc. This fork is maintained at https://github.com/Redcom1988/MarkForScrap-fork and keeps the same behavior while fixing bugs for current Risk of Rain 2 versions.
 
 A mod that allows you to mark items in your inventory that will be automagically scrapped the next time you use a scrapper.
 
@@ -7,6 +9,12 @@ The goal with this mod is to be as close to vanilla behaviour as possible while 
 The vanilla scrapper logic still runs - your item is sucked out of your inventory, the animation plays, and it spits out your scrap - the mod simply circumvents the selection window if you already have pre-selected items.
 
 Note: **This mod requires both server-side and client-side installation.**
+
+## Fork changes
+
+- Fixed items with the `Technology` tag (such as Personal Shield Generator) being blocked from marking. They were wrongly treated as objective-related items.
+- Updated game references for the current Risk of Rain 2 version.
+- Only permanent items can be marked and scrapped. Temporary and rental items remain unmarkable.
 
 ## Usage
 
@@ -33,3 +41,8 @@ Currently available config options are:
 | Setting                                | Default Value         |
 | :------------------------------------- | :-------------------- |
 | Toggle item for scrap (keybind)        |          T            |
+| Debug: print debug logs to console     |        false          |
+
+## License
+
+This fork follows the MIT License of the original project. Original work Copyright (c) 2025 eviegc. See the `LICENSE` file included in the package for the full license text.

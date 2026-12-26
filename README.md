@@ -1,10 +1,18 @@
-# MarkForScrap
+# MarkForScrap (fork)
+
+This is a fork of [MarkForScrap](https://github.com/eviegc/MarkForScrap) by **eviegc**, maintained at https://github.com/Redcom1988/MarkForScrap-fork. The original mod, code, and design belong to eviegc.
 
 A Risk of Rain 2 mod that allows you to mark items in your inventory that will be automagically scrapped the next time you use a scrapper.
 
-See [the README for the mod itself](./Thunderstore/README.md) for usage instructions. Mod installation should be done via the [Thunderstore page](https://thunderstore.io/package/eviegc/MarkForScrap/).
+This fork keeps the same behavior and adds bug fixes for current Risk of Rain 2 versions. In 1.1.4 it fixes items with the `Technology` tag (such as Personal Shield Generator) being blocked from marking, and updates game references. Only permanent items can be marked; temporary and rental items remain unmarkable.
+
+See [the README for the mod itself](./Thunderstore/README.md) for usage instructions. The original Thunderstore page is https://thunderstore.io/package/eviegc/MarkForScrap/. For this fork, see https://github.com/Redcom1988/MarkForScrap-fork.
 
 The following instructions are for the development/building of the mod, and can be ignored if you just want to play with it!
+
+## License
+
+This project is licensed under the MIT License. Original work Copyright (c) 2025 eviegc. The original `LICENSE` file is kept unchanged.
 
 ## Setup
 
