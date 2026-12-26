@@ -1,4 +1,4 @@
-# MarkForScrap (fork)
+# Mark For Scrap Fork
 
 This is a fork of [MarkForScrap](https://github.com/eviegc/MarkForScrap) by **eviegc**. The original mod, code, and design belong to eviegc. This fork is maintained at https://github.com/Redcom1988/MarkForScrap-fork and keeps the same behavior while fixing bugs for current Risk of Rain 2 versions.
 

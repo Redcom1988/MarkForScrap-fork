@@ -2,8 +2,8 @@
 schemaVersion = "0.0.1"
 
 [package]
-namespace = "eviegc"
-name = "MarkForScrap"
+namespace = "Redcom1988"
+name = "MarkForScrapFork"
 description = "Fork of MarkForScrap by eviegc. Allows you to mark items in your inventory that will be automagically scrapped the next time you use a scrapper."
 websiteUrl = "https://github.com/Redcom1988/MarkForScrap-fork"
 containsNsfwContent = false

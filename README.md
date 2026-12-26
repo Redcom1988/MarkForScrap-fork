@@ -1,4 +1,4 @@
-# MarkForScrap (fork)
+# Mark For Scrap Fork
 
 This is a fork of [MarkForScrap](https://github.com/eviegc/MarkForScrap) by **eviegc**, maintained at https://github.com/Redcom1988/MarkForScrap-fork. The original mod, code, and design belong to eviegc.
 
